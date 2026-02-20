@@ -1,6 +1,17 @@
+# Ignore user generated files
+required/AutoGUI.ini
+required/errorLog.txt
+required/convert/empty.txt
+required/convert/lastv1.txt
+required/convert/lastv2.txt
+required/convert/log.txt
+required/convert/returncode.txt
+required/convert/returnstatus.txt
+required/convert/runtime.txt
+required/convert/temp.txt
+required/Sessions/
+*.ini
+!required/Tools/DefaultTools.ini
 
-Easy-Auto-GUI-for-AHK-v2.zip
-Easy-Auto-GUI-for-AHK-v2.zip.tmp
+# Ignore files generated for release
 Launch_AutoGUI.exe
-README.md
-*.md
